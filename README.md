@@ -5,6 +5,13 @@ MOMENTUM OS is a production-grade **Personal Productivity Operating System** bui
 
 ---
 
+## 🟩 The new front end
+
+`studio/` is a new, plain-files interface for Momentum: a row of dominoes, the first one two minutes tall and the last one the
+thing you keep putting off. Run `python3 -m http.server` in this folder and open `studio/`. `node studio/check.mjs` tests its
+rules. There is a short film in `studio/film/film.mp4`. The examples are invented. The app in `src/` is unchanged. Earlier screens
+are on the `classic-ui` branch.
+
 ## ⚡ Flagship Capabilities ($20/mo Premium SaaS Grade)
 
 1. **Mission Control Command Center**: Aggregated command overview with Today's Focus, Urgency Score, Priority Tasks, Upcoming Deadlines, and Focus Time.

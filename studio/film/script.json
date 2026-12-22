@@ -1,0 +1,9 @@
+{"voice":{"bf_emma":0.55,"am_michael":0.45},"speed":0.97,"scenes":[
+{"id":"big","lead":0.8,"tail":0.6,"lines":[["You have an essay to write. Four thousand words, in nine days.",0.95,0.3],["So you clean the kitchen.",0.93]]},
+{"id":"push","lead":0.4,"tail":0.7,"lines":[["You are not lazy. It is just too big to push.",0.93]]},
+{"id":"title","lead":0.4,"tail":0.7,"lines":[["This is Momentum.",0.9]]},
+{"id":"small","lead":0.4,"tail":0.7,"lines":[["It puts something tiny in front. Open the file. Two minutes.",0.94,0.3],["Then a bad title. Then a list. Then one bad page. Each one only a little bigger than the last.",0.96]]},
+{"id":"days","lead":0.4,"tail":0.7,"lines":[["Thirty-five minutes a day, and it is done on day nine.",0.95]]},
+{"id":"gap","lead":0.3,"tail":0.9,"lines":[["Miss a day? Fine. The row jumps over one gap. Just never leave two.",0.94]]},
+{"id":"fall","lead":0.5,"tail":2.6,"lines":[["So. Open the file.",0.9]]},
+{"id":"end","lead":0.6,"tail":2.4,"lines":[["Momentum. Start small enough.",0.91]]}]}
